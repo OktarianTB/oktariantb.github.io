@@ -1,722 +1,222 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-    <!-- Required meta tags -->
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <link rel="icon" type="image/png" href="./assets/img/favicon.png" />
-    <!-- Font Awesome icons (free version)-->
-    <script src="https://kit.fontawesome.com/f821ec4b27.js" crossorigin="anonymous"></script>
-    </script>
-    <!-- Google fonts-->
-    <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet"
-        type="text/css" />
-    <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
-
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
-        integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
-
-    <link href="style.css" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Oktarian Tilney-Bassett personal website">
+    <link rel="icon" type="image/png" href="./assets/img/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
     <title>Oktarian Tilney-Bassett</title>
 </head>
-
 <body>
-    <!-- ----------------------------- HEADER ----------------------------- -->
-    <header class="header">
-        <nav class="navbar navbar-expand-lg fixed-top py-3">
-            <div class="container"><a href="#" class="navbar-brand text-uppercase font-weight-bold">Oktarian
-                    Tilney-Bassett</a>
-                <button type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
-                    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"
-                    class="navbar-toggler navbar-toggler-right"><i class="fa fa-bars"></i></button>
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="site-id" href="#intro">
+                <span class="site-id__name">Oktarian Tilney-Bassett</span>
+                <span class="site-id__meta">Product + systems + execution</span>
+            </a>
+        </header>
 
-                <div id="navbarSupportedContent" class="collapse navbar-collapse">
-                    <ul class="navbar-nav ml-auto">
-                        <li class="nav-item active"><a href="#about"
-                                class="nav-link js-scroll-trigger text-uppercase font-weight-bold">About</a></li>
-                        <li class="nav-item"><a href="#experience"
-                                class="nav-link js-scroll-trigger text-uppercase font-weight-bold">Experience</a></li>
-                        <li class="nav-item"><a href="#education"
-                                class="nav-link js-scroll-trigger text-uppercase font-weight-bold">Education</a></li>
-                        <li class="nav-item"><a href="#projects"
-                                class="nav-link js-scroll-trigger text-uppercase font-weight-bold">Projects</a></li>
-                        <li class="nav-item"><a href="#skills"
-                                class="nav-link js-scroll-trigger text-uppercase font-weight-bold">Skills</a></li>
-                        <li class="nav-item"><a href="#interests"
-                                class="nav-link js-scroll-trigger text-uppercase font-weight-bold">Interests</a></li>
-                    </ul>
+        <main>
+            <section class="hero section" id="intro" aria-labelledby="hero-title">
+                <div class="section-kicker">
+                    <span class="section-kicker__index">01</span>
+                    <span class="section-kicker__label">Current signal</span>
                 </div>
+
+                <div class="hero__body">
+                    <p class="hero__eyebrow">London / Product + systems + execution</p>
+                    <h1 class="hero__title" id="hero-title">
+                        Oktarian
+                        <span>Tilney-Bassett</span>
+                    </h1>
+                    <p class="hero__lede">
+                        Software engineer working at the intersection of product strategy and distributed systems.
+                    </p>
+                </div>
+
+                <aside class="hero__annotation" aria-label="Profile notes">
+                    <p class="annotation-title">Field note</p>
+                    <p class="annotation-copy">
+                        I work across product, systems, and delivery, with a focus on making complex platform problems simpler to operate and easier to scale.
+                    </p>
+                    <div class="hero__links">
+                        <a href="https://github.com/OktarianTB" target="_blank" rel="noreferrer">GitHub</a>
+                        <a href="https://www.linkedin.com/in/oktarian-tb/" target="_blank" rel="noreferrer">LinkedIn</a>
+                    </div>
+                </aside>
+
+                <div class="hero__diagram" aria-hidden="true">
+                    <svg viewBox="0 0 960 520" class="hero__diagram-svg" role="presentation">
+                        <path class="hero__path" d="M18 396C137 395 162 269 262 269C334 269 371 351 439 351C522 351 524 144 660 144C733 144 771 215 844 215C891 215 920 192 942 171" />
+                        <path class="hero__path hero__path--secondary" d="M184 451C268 451 324 422 382 422C457 422 462 480 547 480C616 480 676 433 746 433" />
+                        <circle class="hero__node" cx="262" cy="269" r="6" />
+                        <circle class="hero__node" cx="660" cy="144" r="6" />
+                        <circle class="hero__node" cx="844" cy="215" r="6" />
+                    </svg>
+                </div>
+            </section>
+
+            <section class="section experience" id="experience" aria-labelledby="experience-title">
+                <div class="section-kicker">
+                    <span class="section-kicker__index">02</span>
+                    <span class="section-kicker__label">Selected history</span>
+                </div>
+
+                <div class="section-heading">
+                    <p class="section-heading__eyebrow">Professional experience</p>
+                    <h2 class="section-heading__title" id="experience-title">Recent roles, compressed into the essentials.</h2>
+                </div>
+
+                <div class="experience-list">
+                    <article class="experience-item is-featured reveal-on-scroll" data-period="2023 - Present">
+                        <div class="experience-item__rail">
+                            <span class="experience-item__period">2023 - Present</span>
+                            <span class="experience-item__marker">current</span>
+                        </div>
+                        <div class="experience-item__content">
+                            <header class="experience-item__header">
+                                <h3>Software Engineer</h3>
+                                <p>Palantir · London, UK</p>
+                            </header>
+                            <p class="experience-item__summary">
+                                Leading product and platform work on Apollo, from orchestration engine improvements and cross-boundary artifact export to deployment abstractions that scale across thousands of environments.
+                            </p>
+                            <ul class="experience-item__tags" aria-label="Capabilities">
+                                <li>Java</li>
+                                <li>Kubernetes</li>
+                                <li>Distributed systems</li>
+                                <li>Product design</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="experience-item reveal-on-scroll" data-period="2022 - 2023">
+                        <div class="experience-item__rail">
+                            <span class="experience-item__period">2022 - 2023</span>
+                        </div>
+                        <div class="experience-item__content">
+                            <header class="experience-item__header">
+                                <h3>Software Development Intern</h3>
+                                <p>Amazon · London, UK</p>
+                            </header>
+                            <p class="experience-item__summary">
+                                Built a centralized configuration platform for a critical catalog pipeline component to reduce incident risk caused by configuration errors and miscommunication.
+                            </p>
+                            <ul class="experience-item__tags" aria-label="Capabilities">
+                                <li>Java</li>
+                                <li>AWS</li>
+                                <li>React</li>
+                                <li>TypeScript</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="experience-item reveal-on-scroll" data-period="2022">
+                        <div class="experience-item__rail">
+                            <span class="experience-item__period">2022</span>
+                        </div>
+                        <div class="experience-item__content">
+                            <header class="experience-item__header">
+                                <h3>Software Engineer Intern</h3>
+                                <p>Improbable · London, UK</p>
+                            </header>
+                            <p class="experience-item__summary">
+                                Led the migration to region-based game server allocations, improving operations and enabling zero-downtime cluster moves without customer intervention.
+                            </p>
+                            <ul class="experience-item__tags" aria-label="Capabilities">
+                                <li>Go</li>
+                                <li>Kubernetes</li>
+                                <li>gRPC</li>
+                                <li>Observability</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="experience-item experience-item--compact reveal-on-scroll" data-period="2021">
+                        <div class="experience-item__rail">
+                            <span class="experience-item__period">2021</span>
+                        </div>
+                        <div class="experience-item__content">
+                            <header class="experience-item__header">
+                                <h3>Software Engineer Intern</h3>
+                                <p>Gearset · Cambridge, UK</p>
+                            </header>
+                            <p class="experience-item__summary">
+                                Built customer-facing workflow tooling and internal monitoring surfaces for the Deployment Pipelines team.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="experience-item experience-item--compact reveal-on-scroll" data-period="2020 - 2021">
+                        <div class="experience-item__rail">
+                            <span class="experience-item__period">2020 - 2021</span>
+                        </div>
+                        <div class="experience-item__content">
+                            <header class="experience-item__header">
+                                <h3>Software Engineer Intern</h3>
+                                <p>University Path Advisor · Remote</p>
+                            </header>
+                            <p class="experience-item__summary">
+                                Redesigned the mobile experience and shipped new pathfinding and localization improvements to production.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section interests" id="interests" aria-labelledby="interests-title">
+                <div class="section-kicker">
+                    <span class="section-kicker__index">03</span>
+                    <span class="section-kicker__label">Field notes</span>
+                </div>
+
+                <div class="section-heading">
+                    <p class="section-heading__eyebrow">Interests</p>
+                    <h2 class="section-heading__title" id="interests-title">The areas I keep circling back to.</h2>
+                </div>
+
+                <div class="interests-cloud">
+                    <article class="interest-card reveal-on-scroll">
+                        <span class="interest-card__note">01 / systems</span>
+                        <h3>Distributed systems at real operating scale</h3>
+                    </article>
+                    <article class="interest-card interest-card--offset reveal-on-scroll">
+                        <span class="interest-card__note">02 / product</span>
+                        <h3>Platform design that makes complex systems easy to use</h3>
+                    </article>
+                    <article class="interest-card interest-card--wide reveal-on-scroll">
+                        <span class="interest-card__note">03 / AI</span>
+                        <h3>Moving faster with AI, without breaking things</h3>
+                    </article>
+                    <article class="interest-card reveal-on-scroll">
+                        <span class="interest-card__note">04 / scale</span>
+                        <h3>Systems that stay understandable as they scale</h3>
+                    </article>
+                    <article class="interest-card interest-card--tall reveal-on-scroll">
+                        <span class="interest-card__note">05 / reliability</span>
+                        <h3>Operational reliability that teams can own and manage well</h3>
+                    </article>
+                    <article class="interest-card interest-card--offset reveal-on-scroll">
+                        <span class="interest-card__note">06 / leadership</span>
+                        <h3>Strong technical discussion where the best idea wins</h3>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p class="site-footer__note">&copy; Oktarian Tilney-Bassett</p>
+            <div class="site-footer__links">
+                <a href="https://github.com/OktarianTB" target="_blank" rel="noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/oktarian-tb/" target="_blank" rel="noreferrer">LinkedIn</a>
             </div>
-        </nav>
-    </header>
+        </footer>
+    </div>
 
-    <!-- ----------------------------- ABOUT ----------------------------- -->
-    <section class="resume-section" id="about">
-        <br>
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-5 col-md-5 col-sm-12 col-xs-12">
-                    <br><br><br><br><br>
-                    <div class="text-center">
-                        <br>
-                        <img src="https://github.com/OktarianTB.png" class="profile-image">
-                        <br><br>
-                        <h3>Oktarian Tilney-Bassett</h3>
-                        <br>
-                        <div class="social-icons">
-                            <a class="social-icon" target="_blank" href="https://www.linkedin.com/in/oktarian-tb/"><i
-                                    class="fab fa-linkedin-in"></i></a>
-                            <a class="social-icon" target="_blank" href="https://github.com/OktarianTB"><i
-                                    class="fab fa-github"></i></a>
-                            <!-- <a class="social-icon" target="_blank"
-                                href="./assets/Oktarian_Tilney-Bassett_Resume_Sept2023.pdf"><i
-                                    class="fas fa-file"></i></a> -->
-
-                        </div>
-                        <br />
-                        <br />
-                    </div>
-                </div>
-                <div class="col-lg-7 col-md-7 col-sm-12 col-xs-12">
-                    <br><br><br><br><br>
-                    <div class="py-2">
-                        <p class="lead mb-5">Hi, I'm Oktarian!
-                            I'm a software engineer at Palantir, based in London. I previously studied computer science
-                            at the <a href="https://hkust.edu.hk/home" class="header-link">Hong
-                                Kong University of Science and Technology</a>.
-                                I enjoy solving product and backend problems that enhance user experience 
-                                and focus on the needs of our users and customers.
-                        </p>
-                       <!--  <p class="lead mb-5">You can find my updated resume <a target="_blank"
-                                href="./assets/Oktarian_Tilney-Bassett_Resume_Sept2023.pdf">here</a>.
-                            Feel free to reach out!</p> -->
-                    </div>
-                    <br><br><br>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <hr class="m-0" />
-
-    <!-- ----------------------------- EXPERIENCE ----------------------------- -->
-    <section class="resume-section" id="experience">
-        <div class="container">
-            <div class="page-header">
-                <br><br><br><br>
-                <h1 class="display-4">Work Experience</h1>
-                <br><br><br><br>
-            </div>
-
-            <ul class="timeline">
-                <li>
-                    <div class="timeline-badge info"></div>
-                    <div class="timeline-panel">
-                        <div class="timeline-heading">
-                            <h4 class="timeline-title">Software Engineer</h4>
-                            <p><small class="text-muted"><i class="glyphicon glyphicon-time"></i><a
-                                        href="https://www.palantir.com/about/">Palantir</a>
-                                    ● Since August 2023 ● London, UK</small>
-                            </p>
-                        </div>
-                        <div class="timeline-body">
-                            <p>Since joining Palantir I have been working on <a href="https://www.palantir.com/platforms/apollo/">Apollo</a>,
-                            Palantir's CI/CD deployment platform, which has evolved from an internal tool to powering key Palantir offerings such as
-                            <a href="https://www.palantir.com/mission-manager/">Mission Manager</a> and 
-                            <a href="https://www.palantir.com/offerings/fedstart/">FedStart</a>.</p>
-                            <br>
-                            <p>My team is responsible for all key concepts of the platform, and our orchestration engines orchestrates
-                                thousands of deployments every day, across multiple regions and accredition boundaries, in a safe
-                                and secure manner.</p>
-                            </p>
-                            <br>
-                            <p>I have owned projects accross the platform to develop new capabilities, resolve performance bottlenecks, and drive further adoption
-                                as both the internal usage of the platform grows, and as we onboard new external customers like
-                                 <a href="https://grafana.com/about/press/2025/04/16/grafana-labs-achieves-fedramp-high-authorization-appoints-new-federal-leader/">Grafana</a>
-                                and <a href="https://investors.palantir.com/news-details/2025/Anthropic-Joins-Palantirs-FedStart-Program-to-Deploy-Claude-Application/">Anthropic</a>.</p>
-                            </p>
-                            <br>
-                            <p>I'm actively involved in driving the product direction of the platform, partnering with key stakeholders and design partners
-                                to drive a UX-led approach to our product development.</p>
-                            </p>
-                            <br>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">Java</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">Product Design</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">Kubernetes</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">Grafana</span>
-                        </div>
-                    </div>
-                </li>
-                <li class="timeline-inverted">
-                    <div class="timeline-badge danger"></div>
-                    <div class="timeline-panel">
-                        <div class="timeline-heading">
-                            <h4 class="timeline-title">Software Development Intern</h4>
-                            <p><small class="text-muted"><i class="glyphicon glyphicon-time"></i><a
-                                        href="https://www.aboutamazon.co.uk/">Amazon</a>
-                                    ● November 2022 - February 2023 (3 months) ● London, UK</small>
-                            </p>
-                        </div>
-                        <div class="timeline-body">
-                            <p>Part of the Catalog Orchestration Platform team within the Selection & Catalog systems
-                                org where I built a centralized configuration platform.</p>
-                            <br>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">Java</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">AWS</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">React</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">Typescript</span>
-                        </div>
-                    </div>
-                </li>
-                <li>
-                    <div class="timeline-badge success"></i></div>
-                    <div class="timeline-panel">
-                        <div class="timeline-heading">
-                            <h4 class="timeline-title">Software Engineer
-                                Intern</h4>
-                            <p><small class="text-muted"><i class="glyphicon glyphicon-time"></i><a
-                                        href="https://www.improbable.io/about-us">Improbable</a> ● June - October
-                                    2022 (5 months) ● London, UK</small>
-                            </p>
-                        </div>
-                        <div class="timeline-body">
-                            <p>
-                                Part of the Game Server Orchestration team where I worked on improving the customer
-                                experience through new features and improvements.
-                            </p>
-                            <p>
-                                Led the migration to region-based game
-                                server allocations, enabling zero downtime migrations and improved cluster management.
-                            </p>
-                            <br />
-                            <p>
-                                <i class="fab fa-github" data-toggle="tooltip" data-placement="bottom" data-delay="250"
-                                    title="" data-original-title="GitHub Repository"></i>
-                                <a href="https://github.com/improbable-eng/ims-unreal-demo">ims-unreal-demo</a>
-                            </p>
-                            <br>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">Go</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">AWS</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">Kubernetes</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">GitHub Actions</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">Grafana</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">Datadog</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">gRPC</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">OpenAPI</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">React</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">TypeScript</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">C++</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">Unreal Engine</span>
-                        </div>
-                    </div>
-                </li>
-                <li class="timeline-inverted">
-                    <div class="timeline-badge primary"></i></div>
-                    <div class="timeline-panel">
-                        <div class="timeline-heading">
-                            <h4 class="timeline-title">Software Engineer
-                                Intern</h4>
-                            <p><small class="text-muted"><i class="glyphicon glyphicon-time"></i><a
-                                        href="https://gearset.com/">Gearset</a> ● June - August
-                                    2021 (10 weeks) ● Cambridge, UK</small>
-                            </p>
-                            <div class="timeline-body">
-                                <p>
-                                    Part of the Deployment Pipelines team where I worked on new features, improvements
-                                    and bug fixes.
-                                </p>
-                                <!-- <p>Developed a wizard for creating new CI environments, added support for bitbucket webhooks and created
-                                    a dashboard to monitor deployment pipelines metrics.
-                                </p> -->
-                                <br>
-                                <span class="badge badge-pill text-primary border border-primary ml-1">JavaScript</span>
-                                <span class="badge badge-pill text-primary border border-primary ml-1">React</span>
-                                <span class="badge badge-pill text-primary border border-primary ml-1">C#</span>
-                                <span class="badge badge-pill text-primary border border-primary ml-1">Frontend
-                                    Development</span>
-                                <span class="badge badge-pill text-primary border border-primary ml-1">Backend
-                                    Development</span>
-                            </div>
-                        </div>
-                    </div>
-                </li>
-                <li>
-                    <div class="timeline-badge warning"></i></div>
-                    <div class="timeline-panel">
-                        <div class="timeline-heading">
-                            <h4 class="timeline-title">Software Engineer
-                                Intern</h4>
-                            <p><small class="text-muted"><i class="glyphicon glyphicon-time"></i><a
-                                        href="https://pathadvisor.ust.hk/">University Path Advisor</a>
-                                    ● October 2020 - May 2021 ● Remote</small>
-                            </p>
-                        </div>
-                        <div class="timeline-body">
-                            <p>Completed a re-design of the mobile website UI and integrated new path finding and
-                                localization features to help students find their classes more easily.
-                                Deployed the project to production.
-                            </p>
-                            <br>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">React</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">React Native</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">JavaScript</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">Frontend
-                                Development</span>
-                        </div>
-                    </div>
-                </li>
-                <li class="timeline-inverted">
-                    <div class="timeline-badge green"></div>
-                    <div class="timeline-panel">
-                        <div class="timeline-heading">
-                            <h4 class="timeline-title">Undergraduate Research Assistant</h4>
-                            <p><small class="text-muted"><i class="glyphicon glyphicon-time"></i><a
-                                        href="https://www.cse.ust.hk/">Computer Science Department</a>
-                                    ● September 2020 - February 2021 ● Remote</small>
-                            </p>
-                        </div>
-                        <div class="timeline-body">
-                            <p>
-                                Worked with a team to create a Chrome extension to combat political
-                                polarization by tracking a user’s media preferences and bias and
-                                suggesting articles of opposing viewpoint for the user to read.
-                            </p>
-                            <br>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">Python</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">Flask</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">Backend
-                                Development</span>
-                            <span class="badge badge-pill text-primary border border-primary ml-1">API</span>
-                        </div>
-                    </div>
-                </li>
-            </ul>
-            <br><br><br><br>
-        </div>
-    </section>
-
-    
-    <hr class="m-0" />
-
-    <!-- ----------------------------- EDUCATION ----------------------------- -->
-    <section class="resume-section" id="education">
-        <div class="container">
-            <div class="page-header">
-                <br><br><br><br>
-                <h1 class="display-4">Education</h1>
-                <br>
-            </div>
-            <h3>Hong Kong University of Science and Technology</h3>
-            <h5 class="subtitle">Bachelor of Engineering in Computer Science</h5>
-            <h6 class="subtitle">Hong Kong ● 2019 - 2023</h6>
-            <br>
-            <p><strong>Core Coursework:</strong> OOP and Data Structures (C++), Algorithms,
-                Software Engineering, Operating Systems, Databases<br>
-                <strong>Math Coursework:</strong> Applied Statistics, Discrete Mathematics, Matrix Algebra<br>
-                <strong>Electives:</strong> Social Network Analysis, Computer Graphics, Compilers, Principles of
-                Programming Languages, Search Engines<br>
-            </p>
-
-            <p><strong>Grade:</strong> First Class Honors</p>
-            <p><strong>University website: </strong>
-                <a href="https://hkust.edu.hk/">Official Website</a>
-            </p>
-            <br>
-            <h3>University of Southern California</h3>
-            <h5 class="subtitle">Exchange Semester at Viterbi School of Engineering</h5>
-            <h6 class="subtitle">United States ● Spring 2022</h6>
-            <br>
-            <p>
-                <strong>Coursework:</strong> Blockchain, Computer and Network Security, IT Entrepreneurship
-            </p>
-            <p>
-                <strong>GPA:</strong> 4.0/4.0
-            </p>
-            <br>
-            <h3>French Baccalaureate</h3>
-            <h5 class="subtitle">Science stream</h5>
-            <h6 class="subtitle">France ● Graduated in 2019</h6>
-            <br>
-            <p>
-                <strong>Grade:</strong> 18.21/20
-            </p>
-            <br>
-            <br>
-            <br>
-        </div>
-    </section>
-
-    <hr class="m-0" />
-
-    <!-- ----------------------------- PROJECTS ----------------------------- -->
-    <section class="resume-section" id="projects">
-        <div class="container">
-            <div class="page-header">
-                <br><br><br><br>
-                <h1 class="display-4">Personal Projects</h1>
-                <br><br>
-
-                <div>
-                    <a href="https://github.com/OktarianTB/stock-trading-simulator-v2" class="project card text-dark">
-                        <div class="card-body">
-                            <h5 class="card-title">
-                                <i class="fab fa-github" data-toggle="tooltip" data-placement="bottom" data-delay="250"
-                                    title="" data-original-title="GitHub Repository"></i>
-                                |&nbsp;Stock Trading Simulator v2
-                            </h5>
-                            <p class="card-text">
-                                Built a full-stack application that allows users to simulate trading on the stock market
-                                Implemented a RESTful API backend, a dynamic dashboard frontend, user authentication,
-                                and database management. Created a CI/CD pipeline to automatically deploy the
-                                application to AWS.</i>
-                            </p>
-                            <p class="card-text">
-                                <span class="badge badge-pill text-primary border border-primary ml-1">Go</span>
-                                <span class="badge badge-pill text-primary border border-primary ml-1">JavaScript</span>
-                                <span class="badge badge-pill text-primary border border-primary ml-1">React</span>
-                                <span class="badge badge-pill text-primary border border-primary ml-1">PostgreSQL</span>
-                                <span class="badge badge-pill text-primary border border-primary ml-1">Docker</span>
-                                <span class="badge badge-pill text-primary border border-primary ml-1">AWS</span>
-                                <span class="badge badge-pill text-primary border border-primary ml-1">GitHub
-                                    Actions</span>
-                            </p>
-                        </div>
-                    </a>
-                </div>
-                <br>
-
-                <div>
-                    <a href="https://github.com/OktarianTB/serverless-chat-app" class="project card text-dark">
-                        <div class="card-body">
-                            <h5 class="card-title">
-                                <i class="fab fa-github" data-toggle="tooltip" data-placement="bottom" data-delay="250"
-                                    title="" data-original-title="GitHub Repository"></i>
-                                |&nbsp;Serverless Chat App
-                            </h5>
-                            <p class="card-text">
-                                Created a chat application to exchange messages in real-time using a serverless
-                                architecture deployed on AWS, including to Lambda, DynamoDB, and API Gateway.</i>
-                            </p>
-                            <p class="card-text">
-                                <span class="badge badge-pill text-primary border border-primary ml-1">JavaScript</span>
-                                <span class="badge badge-pill text-primary border border-primary ml-1">React</span>
-                                <span class="badge badge-pill text-primary border border-primary ml-1">AWS</span>
-                            </p>
-                        </div>
-                    </a>
-                </div>
-                <br>
-
-                <div>
-                    <a href="https://github.com/OktarianTB/visitado" class="project card text-dark">
-                        <div class="card-body">
-                            <h5 class="card-title">
-                                <i class="fab fa-github" data-toggle="tooltip" data-placement="bottom" data-delay="250"
-                                    title="" data-original-title="GitHub Repository"></i>
-                                |&nbsp;Visitado
-                            </h5>
-                            <p class="card-text">
-                                Created a travel-based social media platform for users to save their visited locations
-                                around the world and achieve travel milestones to be shared with their network of
-                                friends.
-                            </p>
-                            <p class="card-text">
-                                <span class="badge badge-pill text-primary border border-primary ml-1">JavaScript</span>
-                                <span class="badge badge-pill text-primary border border-primary ml-1">React</span>
-                            </p>
-                        </div>
-                    </a>
-                </div>
-                <br>
-
-                <div>
-                    <a href="https://github.com/OktarianTB/flight-simulator" class="project card text-dark">
-                        <div class="card-body">
-                            <h5 class="card-title">
-                                <i class="fab fa-github" data-toggle="tooltip" data-placement="bottom" data-delay="250"
-                                    title="" data-original-title="GitHub Repository"></i>
-                                |&nbsp;Flight Simulator
-                            </h5>
-                            <p class="card-text">
-                                Created a game where you control a plane through an infinite procedurally generated
-                                terrain.
-                                To generate terrain, a combination of Perlin and Simplex noise is
-                                used to achieve a mountainous look with occasional water areas.
-                            </p>
-                            <p class="card-text">
-                                <span class="badge badge-pill text-primary border border-primary ml-1">C#</span>
-                                <span class="badge badge-pill text-primary border border-primary ml-1">Unity</span>
-                                <span class="badge badge-pill text-primary border border-primary ml-1">Procedural
-                                    Terrain Generation</span>
-                            </p>
-                        </div>
-                    </a>
-                </div>
-                <br>
-                <div>
-                    <a href="https://github.com/OktarianTB/image-processor" class="project card text-dark">
-                        <div class="card-body">
-                            <h5 class="card-title">
-                                <i class="fab fa-github" data-toggle="tooltip" data-placement="bottom" data-delay="250"
-                                    title="" data-original-title="GitHub Repository"></i>
-                                |&nbsp;Image Processor Tool
-                            </h5>
-                            <p class="card-text">
-                                Created a library which provides a set of functions to manipulate images in various
-                                ways by applying image processing algorithms such as gaussian blur,
-                                sobel edge detection, nearest-neighbor resizing, sharpening and pixelization.
-                            </p>
-                            <p class="card-text">
-                                <span class="badge badge-pill text-primary border border-primary ml-1">C++</span>
-                                <span class="badge badge-pill text-primary border border-primary ml-1">Image
-                                    Processing</span>
-                            </p>
-                        </div>
-                    </a>
-                </div>
-
-
-                <br><br>
-                <div class="card-columns">
-
-                    <div>
-                        <a href="https://github.com/OktarianTB/Maze-Generator" class="project card text-dark">
-                            <div class="card-body">
-                                <h5 class="card-title">
-                                    <i class="fab fa-github" data-toggle="tooltip" data-placement="bottom"
-                                        data-delay="250" title="" data-original-title="GitHub Repository"></i>
-                                    |&nbsp;Maze Generator
-                                </h5>
-                                <p class="card-text">
-                                    Generates perfect mazes in the console and displays the solution using backtracking.
-                                </p>
-                                <p class="card-text"><span
-                                        class="badge badge-pill text-primary border border-primary ml-1">C++</span>
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-
-                    <div>
-                        <a href="https://github.com/OktarianTB/Sudoku-Solver" class="project card text-dark">
-                            <div class="card-body">
-                                <h5 class="card-title">
-                                    <i class="fab fa-github" data-toggle="tooltip" data-placement="bottom"
-                                        data-delay="250" title="" data-original-title="GitHub Repository"></i>
-                                    |&nbsp;Sudoku Generator & Solver
-                                </h5>
-                                <p class="card-text">Generates a Sudoku board and
-                                    solves it using backtracking.
-                                    The process is displayed in a GUI.
-                                </p>
-                                <p class="card-text"><span
-                                        class="badge badge-pill text-primary border border-primary ml-1">Python</span>
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-
-                    <div>
-                        <a href="https://github.com/OktarianTB/crossword-generator" class="project card text-dark">
-                            <div class="card-body">
-                                <h5 class="card-title">
-                                    <i class="fab fa-github" data-toggle="tooltip" data-placement="bottom"
-                                        data-delay="250" title="" data-original-title="GitHub Repository"></i>
-                                    |&nbsp;
-                                    Crossword Generator
-                                </h5>
-                                <p class="card-text">
-                                    Generates challenging crossword puzzles to an image format.
-                                </p>
-                                <p class="card-text">
-                                    <span class="badge badge-pill text-primary border border-primary ml-1">Python</span>
-                                    <span class="badge badge-pill text-primary border border-primary ml-1">Flask</span>
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-
-                    <div>
-                        <a href="https://oktarian.itch.io/stick-walker" class="project card text-dark"><img
-                                id="placeholder-project-img" class="card-img-top" src="./assets/img/stick.png"
-                                alt="Stick Walker">
-                            <div class="card-body">
-                                <h5 class="card-title">Stick Walker
-                                </h5>
-                                <p class="card-text">
-                                    A 2D platform game that requires aim and precision to make it through the generated
-                                    level.
-                                </p>
-                                <p class="card-text">
-                                    <span class="badge badge-pill text-primary border border-primary ml-1">C#</span>
-                                    <span class="badge badge-pill text-primary border border-primary ml-1">Unity
-                                        Engine</span>
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-
-                    <div>
-                        <a href="https://github.com/OktarianTB/raytracer" class="project card text-dark">
-                            <div class="card-body">
-                                <h5 class="card-title">
-                                    <i class="fab fa-github" data-toggle="tooltip" data-placement="bottom"
-                                        data-delay="250" title="" data-original-title="GitHub Repository"></i>
-                                    |&nbsp;
-                                    Raytracer
-                                </h5>
-                                <p class="card-text">
-                                    Created a program to render ray-traced images of scenes recursively with refraction
-                                    and reflection.
-                                </p>
-                                <p class="card-text">
-                                    <span class="badge badge-pill text-primary border border-primary ml-1">C++</span>
-                                    <span class="badge badge-pill text-primary border border-primary ml-1">OpenGL</span>
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-
-                    <div>
-                        <a href="https://oktarian.itch.io/superline" class="project card text-dark"><img
-                                id="the-movies-project-img" class="card-img-top" src="./assets/img/superline.png"
-                                alt="Superline Game">
-                            <div class="card-body">
-                                <h5 class="card-title">Superline
-                                </h5>
-                                <p class="card-text">A fun 2D puzzle game where players are
-                                    encouraged to think creatively about how to collect all stars on each level.
-                                </p>
-                                <p class="card-text">
-                                    <span class="badge badge-pill text-primary border border-primary ml-1">C#</span>
-                                    <span class="badge badge-pill text-primary border border-primary ml-1">Unity
-                                        Engine</span>
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-
-                    <div>
-                        <a href="https://github.com/OktarianTB/chat-app" class="project card text-dark">
-                            <div class="card-body">
-                                <h5 class="card-title">
-                                    <i class="fab fa-github" data-toggle="tooltip" data-placement="bottom"
-                                        data-delay="250" title="" data-original-title="GitHub Repository"></i>
-                                    |&nbsp;
-                                    Chat App
-                                </h5>
-                                <p class="card-text">
-                                    Created and deployed a chat web application that allows users to exchange messages
-                                    in real-time. Users can search and send Gifs using Giphy API.
-                                </p>
-                                <p class="card-text"><span
-                                        class="badge badge-pill text-primary border border-primary ml-1">Python</span><span
-                                        class="badge badge-pill text-primary border border-primary ml-1">Flask</span><span
-                                        class="badge badge-pill text-primary border border-primary ml-1">PostgreSQL</span>
-                                </p>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-                <br><br>
-                <div class="text-center">
-                    <strong style="text-align:center">Want to see more projects? Checkout my <a
-                            href="https://github.com/OktarianTB">GitHub</a> profile!</strong><br><br>
-                </div>
-
-            </div>
-            <br><br><br>
-        </div>
-    </section>
-
-    <hr class="m-0" />
-
-    <!-- ----------------------------- SKILLS ----------------------------- -->
-    <section class="resume-section" id="skills">
-        <div class="container">
-            <div class="page-header">
-                <br><br><br><br>
-                <h1 class="display-4">Skills & General Information</h1>
-                <br>
-            </div>
-            <p><strong>Languages:</strong> Over the years I've used a multitude of different languages. I generally trust that I can pick any language up as needed.
-            The following languages are some examples, from most fluent to least.</p>
-            <ul>
-                <li>Java: <i>Backend Development</i></li>
-                <li>Go: <i>Backend Development</i></li>
-                <li>C++: <i>Game Development, Algorithms</i> </li>
-                <li>Python: <i>Web Development with Flask, Web Scraping, Data Science, Artificial Intelligence,
-                        Algorithms</i></li>
-                <li>JavaScript: <i>Frontend & Backend Web Development</i></li>
-                <li>C#: <i>Backend Development with .NET, Game Development</i></li>
-            </ul>
-            <p><strong>Technologies:</strong> </p>
-            <ul>
-                <li>AWS: Experience with DynamoDB, ECS, Lambdas, etc.</li>
-                <li>Docker and Kubernetes: Solid foundational knowledge and some practical experience</li>
-                <li>GitHub Actions: Experience creating and running CI/CD pipelines</li>
-                <li>gRPC: Experience writing API definitions with Protobuf</li>
-                <li>Git & GitHub: Well-versed in version control</li>
-                <li>OpenAPI: Experience working on API specifications and API client/server generation</li>
-            </ul>
-            <p><strong>Observability:</strong> </p>
-            <ul>
-                <li>Grafana: Experience creating dashboards with PromQL, querying logs, etc.</li>
-                <li>Datadog: Experience with debugging systems</li>
-            </ul>
-            <p><strong>Databases:</strong> Relational (MySQL, PostgreSQL), NoSQL (MongoDB, DynamoDB)</p>
-            <p><strong>Game Development:</strong> <i>Portfolio <a href="https://oktarian.itch.io/">Here</a></i></p>
-            <ul>
-                <li>Unreal Engine: Integrated multiplayer services into a demo game</li>
-                <li>Unity Engine: 3+ Years of experience creating over a dozen 2D minigames</li>
-                <li>Computer Graphics coursework</li>
-                <li>Basic knowledge of OpenGL</li>
-            </ul>
-            <p><strong>Game Jams:</strong> Participated in Global Game Jam 2021, GMTK 2020, United Game Jam 2020, Ludum
-                Dare 2019</p>
-            <br>
-            <br>
-            <p><strong>Communication:</strong> Native English & French Speaker</p>
-            <p><strong>Work Authorization:</strong> Can work in the UK and France without need for visa sponsorship</p>
-            <br><br><br><br>
-        </div>
-    </section>
-
-    <hr class="m-0" />
-
-    <!-- ----------------------------- INTERESTS ----------------------------- -->
-    <section class="resume-section" id="interests">
-        <div class="container">
-            <div class="page-header">
-                <br><br><br><br>
-                <h1 class="display-4">Interests & Hobbies</h1>
-                <br>
-                <p>
-                    I enjoy traveling, relaxing by watching tv series or
-                    movies and spending time with my friends. Traveling is an integral part of my way of life, it has
-                    allowed me to gain a better understanding of the world we live in, discover new cultures and make
-                    new friends. I collect magnets of every new location I visit (I have over 300!).
-                </p>
-                <p>
-                    I also enjoy water sports as well as hiking and skiing. I also spend a lot of time exploring new
-                    topics in the software engineering world.
-                </p>
-            </div>
-            <br><br><br><br>
-        </div>
-    </section>
-
-    <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <!-- Bootstrap core JS-->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.bundle.min.js"></script>
-    <!-- Third party plugin JS-->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.min.js"></script>
-    <!-- Core theme JS-->
     <script src="scripts.js"></script>
 </body>
-
 </html>
