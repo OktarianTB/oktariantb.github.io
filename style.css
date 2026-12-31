@@ -51,24 +51,32 @@ a:focus-visible { outline: 2px solid var(--coral); outline-offset: 5px; }
 
 .work { position: relative; padding: clamp(5rem, 10vw, 8rem) 1.5rem 7rem; color: var(--plum-dark); background: #edf3f8; }
 .work__inner { width: min(100%, 900px); margin: auto; }
-.section-intro { margin-bottom: 3.25rem; }
+.section-intro { margin: 0 0 3rem; padding: 1rem 0 1.6rem; border-bottom: 1px solid rgba(24,50,74,.18); animation: rise-in .55s cubic-bezier(.2,.7,.2,1) both; }
 .section-intro .eyebrow { color: #3f779d; }
 .section-intro h1, .section-intro h2 { margin: 0; font-family: var(--display); font-size: clamp(2.8rem, 7vw, 5rem); font-weight: 900; letter-spacing: -.065em; line-height: .95; }
 .section-intro h1 span, .section-intro h2 span { color: #3f779d; }
-.timeline { border-top: 1px solid rgba(24,50,74,.18); }
-.role { display: grid; grid-template-columns: minmax(165px, .32fr) 1fr; gap: 2rem; padding: 2rem 0; border-bottom: 1px solid rgba(24,50,74,.18); opacity: 0; transform: translateY(18px); animation: role-in .6s ease forwards; }
-.role:nth-child(2) { animation-delay: .08s; }.role:nth-child(3) { animation-delay: .16s; }.role:nth-child(4) { animation-delay: .24s; }.role:nth-child(5) { animation-delay: .32s; }.role:nth-child(6) { animation-delay: .4s; }
+.timeline { border-top: 0; }
+.role { display: grid; grid-template-columns: minmax(165px, .32fr) 1fr; gap: 2rem; padding: 2rem 0; border-bottom: 1px solid rgba(24,50,74,.16); opacity: 0; transform: translateY(12px); animation: role-in .5s ease forwards; }
+.role:nth-child(2) { animation-delay: .06s; }
+.role:nth-child(3) { animation-delay: .12s; }
+.role:nth-child(4) { animation-delay: .18s; }
+.role:nth-child(5) { animation-delay: .24s; }
+.role:nth-child(6) { animation-delay: .3s; }
 .role__dates { display: flex; flex-direction: column; align-items: flex-start; gap: .65rem; padding-top: .25rem; color: #647d91; font-size: .83rem; font-weight: 600; }
 .current-label { display: inline-flex; align-items: center; gap: .4rem; color: #34759c; font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; }
 .current-label i { width: .45rem; height: .45rem; border-radius: 50%; background: #4eaa8c; box-shadow: 0 0 0 3px rgba(78,170,140,.16); }
-.role h2, .role h3 { margin: 0; font-family: var(--display); font-size: 1.55rem; font-weight: 900; letter-spacing: -.035em; }
-.role__company { margin: .15rem 0 .8rem; color: #39769b; font-weight: 700; }
+.role h2, .role h3 { margin: 0; font-family: var(--body); font-size: 1.08rem; font-weight: 600; letter-spacing: -.015em; }
+.role__company { margin: .15rem 0 .65rem; color: #39769b; font-family: var(--display); font-size: 1.45rem; font-weight: 900; letter-spacing: -.035em; }
 .role__company span { color: #657c8e; font-size: .88rem; font-weight: 500; }
+.role__positions { display: grid; gap: 1.2rem; }
+.role__position + .role__position { padding-top: 1.2rem; border-top: 1px solid rgba(24,50,74,.12); }
+.role__position h2 { font-size: 1.08rem; }
+.position__dates { margin: .2rem 0 .65rem; color: #647d91; font-size: .8rem; font-weight: 600; }
 .role__summary { max-width: 42rem; margin: 0; color: #465c6b; line-height: 1.65; }
 .role__skills { margin: .9rem 0 0; color: #9b4bb2; font-size: .78rem; font-weight: 700; letter-spacing: .03em; }
 .role__link { display: inline-block; margin-top: .8rem; color: #34759c; font-size: .85rem; font-weight: 700; }
 .role__link:hover { text-decoration: underline; }
-.role--research { padding-bottom: 0; }
+.role--research { padding-bottom: 0; border-bottom: 0; }
 
 .bottom-nav { position: fixed; z-index: 5; bottom: 1.15rem; left: 50%; display: flex; gap: .4rem; padding: .55rem; border: 1px solid rgba(244,237,220,.24); border-radius: 999px; background: rgba(16,36,58,.97); box-shadow: 0 16px 44px rgba(7,17,31,.42), 0 0 0 5px rgba(244,237,220,.07); backdrop-filter: blur(16px); transform: translateX(-50%); }
 .bottom-nav__link { display: flex; align-items: center; gap: .6rem; padding: .9rem 1.3rem; border-radius: 999px; color: #c9d8d1; font-size: .98rem; font-weight: 700; transition: background .2s ease, color .2s ease; }
@@ -98,7 +106,8 @@ a:focus-visible { outline: 2px solid var(--coral); outline-offset: 5px; }
   .section-intro { margin-bottom: 2.3rem; }
   .role { grid-template-columns: 1fr; gap: .75rem; padding: 1.5rem 0; }
   .role__dates { flex-direction: row; flex-wrap: wrap; align-items: center; gap: .8rem; }
-  .role h2, .role h3 { font-size: 1.4rem; }
+  .role h2, .role h3 { font-size: 1.02rem; }
+  .role__company { font-size: 1.3rem; }
   .bottom-nav { bottom: .65rem; }
   .bottom-nav__link { padding: .8rem 1.15rem; font-size: .94rem; }
 }
