@@ -3,220 +3,42 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Oktarian Tilney-Bassett personal website">
+    <meta name="theme-color" content="#3d194b">
+    <meta name="description" content="Oktarian Tilney-Bassett — Software Engineer at Palantir Technologies.">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%9A%80%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
     <link href="style.css" rel="stylesheet">
-    <title>Oktarian Tilney-Bassett</title>
+    <title>Oktarian Tilney-Bassett — Software Engineer</title>
 </head>
 <body>
-    <div class="page-shell">
-        <header class="site-header">
-            <a class="site-id" href="#intro">
-                <span class="site-id__name">Oktarian Tilney-Bassett</span>
-                <span class="site-id__meta">Product + systems + execution</span>
-            </a>
-        </header>
+    <main>
+        <section class="hero" id="overview" aria-labelledby="hero-title">
+            <div class="decor decor--flower decor--flower-one" aria-hidden="true">✿</div>
+            <div class="decor decor--flower decor--flower-two" aria-hidden="true">✿</div>
+            <div class="decor decor--flower decor--flower-three" aria-hidden="true">✿</div>
+            <div class="decor decor--flower decor--flower-four" aria-hidden="true">✿</div>
+            <div class="decor decor--asterisk decor--asterisk-one" aria-hidden="true">✹</div>
+            <div class="decor decor--asterisk decor--asterisk-two" aria-hidden="true">✹</div>
+            <div class="decor decor--blob decor--blob-one" aria-hidden="true"></div>
+            <div class="decor decor--blob decor--blob-two" aria-hidden="true"></div>
+            <div class="decor decor--pill" aria-hidden="true"></div>
 
-        <main>
-            <section class="hero section" id="intro" aria-labelledby="hero-title">
-                <div class="section-kicker">
-                    <span class="section-kicker__index">01</span>
-                    <span class="section-kicker__label">Current signal</span>
+            <div class="hero__content">
+                <p class="eyebrow">Hello, I’m</p>
+                <h1 id="hero-title"><span class="hero__first-name">Oktarian</span><span class="hero__surname">Tilney-Bassett</span></h1>
+                <div class="social-links" aria-label="Social links">
+                    <a href="https://www.linkedin.com/in/oktarian-tb/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                    <a href="https://github.com/OktarianTB" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
                 </div>
-
-                <div class="hero__body">
-                    <p class="hero__eyebrow">London / Product + systems + execution</p>
-                    <h1 class="hero__title" id="hero-title">
-                        Oktarian
-                        <span>Tilney-Bassett</span>
-                    </h1>
-                    <p class="hero__lede">
-                        Software engineer working at the intersection of product strategy and distributed systems.
-                    </p>
-                </div>
-
-                <aside class="hero__annotation" aria-label="Profile notes">
-                    <p class="annotation-title">Field note</p>
-                    <p class="annotation-copy">
-                        I work across product, systems, and delivery, with a focus on making complex platform problems simpler to operate and easier to scale.
-                    </p>
-                    <div class="hero__links">
-                        <a href="https://github.com/OktarianTB" target="_blank" rel="noreferrer">GitHub</a>
-                        <a href="https://www.linkedin.com/in/oktarian-tb/" target="_blank" rel="noreferrer">LinkedIn</a>
-                    </div>
-                </aside>
-
-                <div class="hero__diagram" aria-hidden="true">
-                    <svg viewBox="0 0 960 520" class="hero__diagram-svg" role="presentation">
-                        <path class="hero__path" d="M18 396C137 395 162 269 262 269C334 269 371 351 439 351C522 351 524 144 660 144C733 144 771 215 844 215C891 215 920 192 942 171" />
-                        <path class="hero__path hero__path--secondary" d="M184 451C268 451 324 422 382 422C457 422 462 480 547 480C616 480 676 433 746 433" />
-                        <circle class="hero__node" cx="262" cy="269" r="6" />
-                        <circle class="hero__node" cx="660" cy="144" r="6" />
-                        <circle class="hero__node" cx="844" cy="215" r="6" />
-                    </svg>
-                </div>
-            </section>
-
-            <section class="section experience" id="experience" aria-labelledby="experience-title">
-                <div class="section-kicker">
-                    <span class="section-kicker__index">02</span>
-                    <span class="section-kicker__label">Selected history</span>
-                </div>
-
-                <div class="section-heading">
-                    <p class="section-heading__eyebrow">Professional experience</p>
-                    <h2 class="section-heading__title" id="experience-title">Recent roles, compressed into the essentials.</h2>
-                </div>
-
-                <div class="experience-list">
-                    <article class="experience-item is-featured reveal-on-scroll" data-period="2023 - Present">
-                        <div class="experience-item__rail">
-                            <span class="experience-item__period">2023 - Present</span>
-                            <span class="experience-item__marker">current</span>
-                        </div>
-                        <div class="experience-item__content">
-                            <header class="experience-item__header">
-                                <h3>Software Engineer</h3>
-                                <p>Palantir · London, UK</p>
-                            </header>
-                            <p class="experience-item__summary">
-                                Leading product and platform work on Apollo, from orchestration engine improvements and cross-boundary artifact export to deployment abstractions that scale across thousands of environments.
-                            </p>
-                            <ul class="experience-item__tags" aria-label="Capabilities">
-                                <li>Java</li>
-                                <li>Kubernetes</li>
-                                <li>Distributed systems</li>
-                                <li>Product design</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <article class="experience-item reveal-on-scroll" data-period="2022 - 2023">
-                        <div class="experience-item__rail">
-                            <span class="experience-item__period">2022 - 2023</span>
-                        </div>
-                        <div class="experience-item__content">
-                            <header class="experience-item__header">
-                                <h3>Software Development Intern</h3>
-                                <p>Amazon · London, UK</p>
-                            </header>
-                            <p class="experience-item__summary">
-                                Built a centralized configuration platform for a critical catalog pipeline component to reduce incident risk caused by configuration errors and miscommunication.
-                            </p>
-                            <ul class="experience-item__tags" aria-label="Capabilities">
-                                <li>Java</li>
-                                <li>AWS</li>
-                                <li>React</li>
-                                <li>TypeScript</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <article class="experience-item reveal-on-scroll" data-period="2022">
-                        <div class="experience-item__rail">
-                            <span class="experience-item__period">2022</span>
-                        </div>
-                        <div class="experience-item__content">
-                            <header class="experience-item__header">
-                                <h3>Software Engineer Intern</h3>
-                                <p>Improbable · London, UK</p>
-                            </header>
-                            <p class="experience-item__summary">
-                                Led the migration to region-based game server allocations, improving operations and enabling zero-downtime cluster moves without customer intervention.
-                            </p>
-                            <ul class="experience-item__tags" aria-label="Capabilities">
-                                <li>Go</li>
-                                <li>Kubernetes</li>
-                                <li>gRPC</li>
-                                <li>Observability</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <article class="experience-item experience-item--compact reveal-on-scroll" data-period="2021">
-                        <div class="experience-item__rail">
-                            <span class="experience-item__period">2021</span>
-                        </div>
-                        <div class="experience-item__content">
-                            <header class="experience-item__header">
-                                <h3>Software Engineer Intern</h3>
-                                <p>Gearset · Cambridge, UK</p>
-                            </header>
-                            <p class="experience-item__summary">
-                                Built customer-facing workflow tooling and internal monitoring surfaces for the Deployment Pipelines team.
-                            </p>
-                        </div>
-                    </article>
-
-                    <article class="experience-item experience-item--compact reveal-on-scroll" data-period="2020 - 2021">
-                        <div class="experience-item__rail">
-                            <span class="experience-item__period">2020 - 2021</span>
-                        </div>
-                        <div class="experience-item__content">
-                            <header class="experience-item__header">
-                                <h3>Software Engineer Intern</h3>
-                                <p>University Path Advisor · Remote</p>
-                            </header>
-                            <p class="experience-item__summary">
-                                Redesigned the mobile experience and shipped new pathfinding and localization improvements to production.
-                            </p>
-                        </div>
-                    </article>
-                </div>
-            </section>
-
-            <section class="section interests" id="interests" aria-labelledby="interests-title">
-                <div class="section-kicker">
-                    <span class="section-kicker__index">03</span>
-                    <span class="section-kicker__label">Field notes</span>
-                </div>
-
-                <div class="section-heading">
-                    <p class="section-heading__eyebrow">Interests</p>
-                    <h2 class="section-heading__title" id="interests-title">The areas I keep circling back to.</h2>
-                </div>
-
-                <div class="interests-cloud">
-                    <article class="interest-card reveal-on-scroll">
-                        <span class="interest-card__note">01 / systems</span>
-                        <h3>Distributed systems at real operating scale</h3>
-                    </article>
-                    <article class="interest-card interest-card--offset reveal-on-scroll">
-                        <span class="interest-card__note">02 / product</span>
-                        <h3>Platform design that makes complex systems easy to use</h3>
-                    </article>
-                    <article class="interest-card interest-card--wide reveal-on-scroll">
-                        <span class="interest-card__note">03 / AI</span>
-                        <h3>Moving faster with AI, without breaking things</h3>
-                    </article>
-                    <article class="interest-card reveal-on-scroll">
-                        <span class="interest-card__note">04 / scale</span>
-                        <h3>Systems that stay understandable as they scale</h3>
-                    </article>
-                    <article class="interest-card interest-card--tall reveal-on-scroll">
-                        <span class="interest-card__note">05 / reliability</span>
-                        <h3>Operational reliability that teams can own and manage well</h3>
-                    </article>
-                    <article class="interest-card interest-card--offset reveal-on-scroll">
-                        <span class="interest-card__note">06 / leadership</span>
-                        <h3>Strong technical discussion where the best idea wins</h3>
-                    </article>
-                </div>
-            </section>
-        </main>
-
-        <footer class="site-footer">
-            <p class="site-footer__note">&copy; Oktarian Tilney-Bassett</p>
-            <div class="site-footer__links">
-                <a href="https://github.com/OktarianTB" target="_blank" rel="noreferrer">GitHub</a>
-                <a href="https://www.linkedin.com/in/oktarian-tb/" target="_blank" rel="noreferrer">LinkedIn</a>
             </div>
-        </footer>
-    </div>
+        </section>
+    </main>
 
-    <script src="scripts.js"></script>
+    <nav class="bottom-nav" aria-label="Primary navigation">
+        <a class="bottom-nav__link bottom-nav__link--active" href="#overview"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/><path d="M3 10h18"/></svg> Overview</a>
+        <a class="bottom-nav__link" href="work.html"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"/></svg> Work</a>
+    </nav>
 </body>
 </html>
